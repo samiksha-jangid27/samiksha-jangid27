@@ -1,5 +1,13 @@
 <img src="./profile-banner.svg" alt="Samiksha Jangid — Full-stack development and applied machine learning" width="100%" />
 
+Explore my work across **full-stack applications, mobile workflows, desktop systems, security tools, machine learning, analytics and cloud infrastructure**. Each project documents its current scope and evaluation boundaries.
+
+- **Mobile:** [LaundryTrack](https://github.com/samiksha-jangid27/LaundryTrack) — garment custody, QR reconciliation and delivery acknowledgement; Android release available.
+- **Cloud:** [ShopSmart](https://github.com/samiksha-jangid27/shopsmart) — application and deployment work built on an attributed course template; cloud execution evidence is documented separately from source configuration.
+- **Analytics:** [Telecom analytics](https://github.com/samiksha-jangid27/SectionC_G5_Telecom_Analytics) — ETL and Tableau work; historical outputs are being reconciled with the corrected source-label pipeline.
+
+Selected team projects below include my responsibilities. Planning-stage repositories are labeled as such in their own documentation.
+
 I'm **Samiksha**, a third-year student interested in building useful software and understanding how it works—from the interface and API to the database and evaluation pipeline.
 
 [LinkedIn](https://www.linkedin.com/in/samiksha-jangid/) · [Email](mailto:samikshajangid30@gmail.com)
