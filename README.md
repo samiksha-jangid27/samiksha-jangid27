@@ -1,53 +1,117 @@
-<img src="./profile-banner.svg" alt="Samiksha Jangid — Full-stack development and applied machine learning" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-banner-dark.svg">
+  <img src="./profile-banner.svg" alt="Samiksha Jangid - thoughtful software, from interface to infrastructure" width="100%">
+</picture>
 
-Explore my work across **full-stack applications, mobile workflows, desktop systems, security tools, machine learning, analytics and cloud infrastructure**. Each project documents its current scope and evaluation boundaries.
+<br>
 
-- **Mobile:** [LaundryTrack](https://github.com/samiksha-jangid27/LaundryTrack) — garment custody, QR reconciliation and delivery acknowledgement; Android release available.
-- **Cloud:** [ShopSmart](https://github.com/samiksha-jangid27/shopsmart) — application and deployment work built on an attributed course template; cloud execution evidence is documented separately from source configuration.
-- **Analytics:** [Telecom analytics](https://github.com/samiksha-jangid27/SectionC_G5_Telecom_Analytics) — ETL and Tableau work; historical outputs are being reconciled with the corrected source-label pipeline.
+I'm **Samiksha**, a third-year computer science student building across web, mobile, desktop, and applied machine learning. I like understanding the whole system: the experience people use, the data it depends on, and what happens when things go wrong.
 
-Selected team projects below include my responsibilities. Planning-stage repositories are labeled as such in their own documentation.
+[LinkedIn](https://www.linkedin.com/in/samiksha-jangid/) &nbsp; / &nbsp; [Email](mailto:samikshajangid30@gmail.com) &nbsp; / &nbsp; [Developer portfolio](https://github.com/samiksha-jangid27/samiksha.portfolio)
 
-I'm **Samiksha**, a third-year student interested in building useful software and understanding how it works—from the interface and API to the database and evaluation pipeline.
+<br>
 
-[LinkedIn](https://www.linkedin.com/in/samiksha-jangid/) · [Email](mailto:samikshajangid30@gmail.com)
+## Selected work
 
-## Selected projects
+A few projects that show how I think and what I build.
 
-### [CollabSphere](https://github.com/samiksha-jangid27/CollabSphere)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A collaboration marketplace for creators and brands, developed as a team project. Includes creator discovery, profiles, and collaboration requests, with documented API contracts and backend tests.
+**01 &nbsp; / &nbsp; FULL-STACK**
 
-**Next.js · TypeScript · Express · MongoDB · Jest**
+### [CollabSphere ↗](https://github.com/samiksha-jangid27/CollabSphere)
 
-### [Flight Delay Prediction](https://github.com/samiksha-jangid27/flight-delay-prediction)
+A team-built marketplace connecting creators and brands through discovery, collaboration requests, and realtime messaging.
 
-A team ML project exploring pre-departure flight delay risk through chronological evaluation, historical features, and calibrated classifiers. **My role: team lead for the data pipeline and leakage prevention.** The repository documents evaluation results and remaining feature-availability limitations.
+<sub>Next.js · TypeScript · Express · MongoDB · Socket.io</sub>
 
-**Python · pandas · scikit-learn · XGBoost · pytest**
+</td>
+<td width="50%" valign="top">
 
-### [ThreatLens CLI](https://github.com/samiksha-jangid27/ThreatLens-CLI)
+**02 &nbsp; / &nbsp; MOBILE**
 
-A behavioral anomaly detection CLI exploring Linux system, process, and network telemetry. Combines statistical and ML signals with incident investigation and reporting. Current evaluation uses controlled synthetic scenarios.
+### [LaundryTrack ↗](https://github.com/samiksha-jangid27/LaundryTrack)
 
-**Python · Isolation Forest · SQLite · Docker · GitHub Actions**
+A pickup-to-delivery workflow with garment custody, QR reconciliation, and customer acknowledgement. Android release available.
 
-### [Athena](https://github.com/samiksha-jangid27/Athena)
+<sub>React Native · Expo · Node.js · PostgreSQL</sub>
 
-A desktop examination platform with an Electron client and a shared backend. Explores server-authoritative deadlines, autosave and recovery, role-based access, and assessment audit trails.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Electron · React · Express · PostgreSQL · Prisma**
+**03 &nbsp; / &nbsp; DESKTOP & SYSTEMS**
 
-## What I'm focusing on
+### [Athena ↗](https://github.com/samiksha-jangid27/Athena)
 
-- **Software engineering:** reliable APIs, database design, testing, and deployment.
+A desktop examination platform exploring server-authoritative deadlines, autosave, recovery, and assessment audit trails.
 
-- **Applied ML:** reproducible pipelines, chronological validation, and honest evaluation.
+<sub>Electron · React · Express · PostgreSQL · Prisma</sub>
 
-- **Fundamentals:** data structures, algorithms, and the systems behind my projects.
+</td>
+<td width="50%" valign="top">
 
-## Connect
+**04 &nbsp; / &nbsp; SECURITY**
 
-I'm interested in software engineering opportunities and thoughtful project collaborations.
+### [ThreatLens CLI ↗](https://github.com/samiksha-jangid27/ThreatLens-CLI)
 
-Reach me on [LinkedIn](https://www.linkedin.com/in/samiksha-jangid/) or at **[samikshajangid30@gmail.com](mailto:samikshajangid30@gmail.com)**.
+Behavioral anomaly detection with an offline investigation workflow and readable incident reports. Evaluated on controlled synthetic scenarios.
+
+<sub>Python · Isolation Forest · SQLite · Docker</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**05 &nbsp; / &nbsp; MACHINE LEARNING**
+
+### [Flight Delay Prediction ↗](https://github.com/samiksha-jangid27/flight-delay-prediction)
+
+Chronological evaluation of classical classifiers and an embedding MLP. My team role: data pipeline, leakage prevention, and the neural network.
+
+<sub>Python · pandas · XGBoost · PyTorch · pytest</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**06 &nbsp; / &nbsp; CLOUD & DELIVERY**
+
+### [ShopSmart ↗](https://github.com/samiksha-jangid27/shopsmart)
+
+Storefront and API development with container and Terraform deployment assets, built on an attributed course template.
+
+<sub>Next.js · Express · Prisma · Docker · Terraform</sub>
+
+</td>
+</tr>
+</table>
+
+Each repository explains its setup, tests, current scope, and remaining limitations. Team work is attributed in the project documentation and history.
+
+<br>
+
+## Beyond the shortlist
+
+[StayYaar](https://github.com/samiksha-jangid27/StayYaar) — accommodation discovery across web and mobile.<br>
+[Telecom analytics](https://github.com/samiksha-jangid27/SectionC_G5_Telecom_Analytics) — source-preserving ETL and Tableau analysis.<br>
+[Banking-stock analytics](https://github.com/samiksha-jangid27/Stock_Market_Analysis) — reproducible historical price summaries.<br>
+[Document research assistant](https://github.com/samiksha-jangid27/rag_agentic_ai) — PDF retrieval with web search and Gemini.
+
+<br>
+
+## How I work
+
+**Understand the problem.** Model the data and define a useful first journey.<br>
+**Build the whole path.** Connect the interface, API, and persistence layer.<br>
+**Check the evidence.** Test important behavior and document what the results establish.
+
+<br>
+
+---
+
+Interested in software engineering opportunities and thoughtful collaborations.<br>
+**[Let's connect on LinkedIn ↗](https://www.linkedin.com/in/samiksha-jangid/)**
