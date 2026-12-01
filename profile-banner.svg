@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-labelledby="title description">
-<title id="title">Samiksha Jangid - Software and applied AI</title>
-<desc id="description">An editorial introduction with serif lettering and a geometric doorway: thoughtful software, from interface to infrastructure.</desc>
-<rect width="1200" height="360" rx="16" fill="#f4f1e8"/>
-<text x="54" y="51" fill="#617267" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">SOFTWARE / SYSTEMS / APPLIED AI</text>
-<text x="49" y="150" fill="#173c33" font-family="Georgia,'Times New Roman',serif" font-size="86" letter-spacing="-4">Samiksha Jangid.</text>
-<text x="54" y="202" fill="#173c33" font-family="Arial,sans-serif" font-size="22">Thoughtful software, from interface to infrastructure.</text>
-<path d="M54 259H754" stroke="#d6ddd1"/>
-<circle cx="60" cy="301" r="5" fill="#56763e"/>
-<text x="79" y="306" fill="#617267" font-family="Arial,sans-serif" font-size="15" letter-spacing="1">BUILD WITH CURIOSITY. FINISH WITH CARE.</text>
-<g transform="translate(867 62)">
-<path d="M0 233V85C0 38 38 0 85 0H190V233" stroke="#d6ddd1" stroke-width="2"/>
-<path d="M29 233V95C29 58 59 28 96 28H162V233" stroke="#56763e" stroke-width="2"/>
-<path d="M58 233V105C58 79 79 58 105 58H133V233" stroke="#d6ddd1" stroke-width="2"/>
-<path d="M-25 233H215" stroke="#173c33" stroke-width="2"/>
-<circle cx="133" cy="160" r="5" fill="#56763e"/>
-<path d="M190 15H220M205 0V30" stroke="#56763e" stroke-width="2"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">hi, i'm samiksha. i turn curiosity into code.</title>
+<desc id="desc">A paper-white illustrated header matching the Samiksha.exe portfolio, with Doodle Samiksha in her yellow hoodie typing at a laptop.</desc>
+<rect width="1200" height="400" rx="16" fill="#FCFBF7"/>
+<text x="54" y="48" fill="#66665E" font-family="monospace" font-size="12" letter-spacing="2">THE MAKING OF SAMIKSHA.EXE</text>
+<text x="51" y="133" fill="#252525" font-family="Georgia,serif" font-size="65" letter-spacing="-2">hi, i'm</text>
+<path d="M56 226Q247 217 460 228" stroke="#F3CD69" stroke-width="20" stroke-linecap="round"/>
+<text x="49" y="219" fill="#252525" font-family="Georgia,serif" font-size="91" letter-spacing="-4">samiksha.</text>
+<text x="56" y="278" fill="#252525" font-family="Arial,sans-serif" font-size="25">i turn curiosity into code.</text>
+<text x="56" y="342" fill="#66665E" font-family="Arial,sans-serif" font-size="16">a curious mind. a very persistent heart.</text>
+<circle cx="974" cy="207" r="137" fill="#F5EEDC"/>
+<g transform="translate(800 20) scale(.82)" fill="none" stroke="#252525" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="221" cy="397" rx="142" ry="10" fill="#ECECE5" stroke="none"></ellipse><g data-part="figure"><g data-part="hair-back"><path d="M151 128C141 68 181 43 218 51c59-17 103 33 94 98l8 100c-20 35-68 37-94 20-47 32-91 3-90-20Z" fill="#252525"></path><path d="M154 142c-10 28-6 64 0 83m146-69c10 25 10 58 0 79" stroke="#55524A" stroke-width="2"></path></g><g data-part="legs" fill="#555E51"><path data-part="leg-left" d="M189 307c-27 12-65 39-68 63-2 20 45 19 71 10l51-27-27-35"></path><path data-part="leg-right" d="M251 310c34 10 60 34 71 53 13 25-27 32-60 15l-57-28"></path><path d="m165 371-26 5c-9 2-14 14-8 18 11 6 36-2 45-7m104-13 28 8c10 4 8 14-2 16-13 3-31-6-41-11" fill="#FCFBF7"></path></g><g data-part="body"><path d="M177 210c-20 10-27 49-22 84l19 24c30 10 63 12 99-1l15-28c1-34-5-63-25-77l-41-9Z" fill="#F3CD69"></path><path d="M193 210c4 19 44 25 59 1m-50 15 1 27m37-27-2 28m-57 29c17 11 50 12 72 0m-72 0 5 22h61l6-22"></path><path d="M202 253h0m36 1h0" stroke-width="5"></path></g><g data-part="head"><path d="M164 128c-16-12-24 13-8 24m137-24c17-10 23 16 7 24" fill="#E9BB99"></path><path d="M160 111c1-36 115-51 132 1l-2 48c-4 34-32 52-62 52-35 0-66-22-67-54Z" fill="#F0C8A8"></path><g data-part="hair"><path d="M154 125c-13-36 7-72 44-73 38-12 81-6 98 32 10 18 8 37 1 52-10-10-18-28-20-46-29 25-68 29-87 11-7 15-20 23-36 24Z" fill="#252525"></path><path d="M178 79c19-17 56-20 79-9m-60 14c13-4 33-7 44-4" stroke="#5B554A" stroke-width="2"></path><path d="m186 72-5 12 21-3" stroke="#F3CD69" stroke-width="5"></path></g><g data-part="eyebrows"><path d="m180 128q8-5 15-1m50 0q8-5 15 1"></path></g><g data-part="eyes"><path d="m180 147q7-12 14 0m52 0q7-12 14 0"></path></g><path d="m220 146-3 14h6" stroke="#C48E6D" stroke-width="2"></path><ellipse cx="178" cy="162" rx="10" ry="5" fill="#DD978B" stroke="none" opacity=".55"></ellipse><ellipse cx="263" cy="162" rx="10" ry="5" fill="#DD978B" stroke="none" opacity=".55"></ellipse><g data-part="mouth"><path d="M206 173q16 25 32-1Z" fill="#FFF9EE"></path></g></g><g data-part="arm-left"><path d="M170 226c-18 3-24 37-15 50l40 13 8-19-30-13" fill="#F3CD69"></path><path d="m195 272 16 3c14 2 12 15-1 17l-16-4" fill="#F0C8A8"></path></g><g data-part="arm-right"><path d="M277 227c19 5 24 32 15 48l-37 14-9-19 26-13" fill="#F3CD69"></path><path d="m253 271-16 4c-14 3-10 15 1 17l18-4" fill="#F0C8A8"></path></g><g data-part="accessories"><path d="M160 264h122l-11 76H174Z" fill="#E6E9DF"></path><path d="M174 340h99l14 7H161Z" fill="#D9DDD0"></path><path d="m216 293-6 7 7 7m13-14 6 7-7 7" stroke-width="2"></path><path d="m225 291-3 18" stroke-width="2"></path><path d="m259 275 11 1-2 10-11-1Z" fill="#F3CD69" stroke-width="1.5"></path></g></g></g>
+<g stroke="#252525" stroke-width="2" stroke-linecap="round"><path d="m728 82 9 16 17 3-16 8-3 18-9-16-17-3 16-8Z" fill="#F3CD69"/><path d="m1125 294 3 13 12 4-12 4-3 13-4-13-12-4 12-4Z" fill="#F3D9D5"/></g>
+<rect x="727" y="194" width="91" height="35" rx="9" fill="#D9E5D8" transform="rotate(-7 727 194)"/>
+<text x="741" y="215" fill="#252525" font-family="monospace" font-size="14" transform="rotate(-7 741 215)">{ ideas }</text>
+<text x="1029" y="61" fill="#66665E" font-family="Georgia,serif" font-style="italic" font-size="15">one bug at a time.</text>
+<path d="M1080 70Q1130 101 1080 122m0 0 9-2m-9 2 1-9" stroke="#66665E" stroke-width="1.5"/>
+</svg>
