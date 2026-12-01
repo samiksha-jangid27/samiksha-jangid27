@@ -1,4 +1,4 @@
-<img src="./profile-banner.svg" alt="hi, i'm samiksha. i turn curiosity into code. An illustrated header with Doodle Samiksha in her yellow hoodie." width="100%">
+<img src="./profile-banner.svg" alt="hi, i'm samiksha. i turn curiosity into code. An illustrated header with curly-haired Doodle Samiksha wearing black-framed glasses and a yellow hoodie." width="100%">
 
 <br>
 
